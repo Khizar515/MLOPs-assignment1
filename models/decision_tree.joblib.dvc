@@ -1,0 +1,5 @@
+outs:
+- md5: 329a4137f0672d3c51f5866e4cd9cb38
+  size: 4332
+  hash: md5
+  path: decision_tree.joblib
