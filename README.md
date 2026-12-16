@@ -6,7 +6,7 @@ This project implements a machine learning workflow for diabetes classification 
 
 ## Dataset
 
-The original dataset is synthetic_dataset.csv. The original dataset and all processed dataset versions are tracked using DVC.
+The original dataset is synthetic_diabetes.csv. The original dataset and all processed dataset versions are tracked using DVC.
 
 ## Data Preprocessing
 
