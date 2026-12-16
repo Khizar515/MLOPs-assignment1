@@ -1,0 +1,5 @@
+outs:
+- md5: b0b4681f094f5b5f99381ffa4ee8d8a2
+  size: 1084581
+  hash: md5
+  path: train_smote.csv

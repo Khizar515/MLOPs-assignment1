@@ -1,0 +1,5 @@
+/train_raw.csv
+/test_raw.csv
+/train_scaled.csv
+/test_scaled.csv
+/train_smote.csv
