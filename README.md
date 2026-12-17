@@ -49,15 +49,7 @@ The following artifacts are tracked using DVC:
 - Random Forest model
 
 The trained models are saved using Joblib. Each saved model includes the fitted Min-Max scaler and the trained classifier.
-
 GitHub contains the source code, notebook, documentation and DVC metadata files. The dataset and model contents are stored in the local DVC cache.
-
-## Running the Project
-
-1. Install the dependencies: pip install -r requirements.txt
-2. Make the DVC-tracked original dataset available in the project directory.
-3. Execute assignment1.py or run the cells in assignment1.ipynb in order.
-4. Run dvc status to verify DVC tracking.
 
 ## Conclusion
 
